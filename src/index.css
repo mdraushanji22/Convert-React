@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@import url("https://fonts.cdnfonts.com/css/pp-neue-montreal");
+
+:root {
+  --font-primary: "PP Neue Montreal", sans-serif;
+  --text-color: rgba(245, 245, 245, 0.9);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: hidden;
+  width: 100%;
+  background-color: #fff;
+}
+
+body {
+  font-family: var(--font-primary);
+  background-color: #fff;
+  color: #000;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  overflow-x: hidden;
+  width: 100%;
+}
